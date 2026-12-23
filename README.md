@@ -1,2 +1,2 @@
 # 25070154-gif.github.io
-my personal website
+Learning Github is fun.
